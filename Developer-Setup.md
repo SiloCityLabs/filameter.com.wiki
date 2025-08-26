@@ -5,8 +5,8 @@ To run the project locally:
 1. `git clone git@github.com:SiloCityLabs/filameter.com.git`
 2. `cd filameter.com`
 3. Copy `.env.example` and create `.env.local` and update values
-4. `npm install` to install missing packages
-5. `npm run dev`
+4. `pnpm install` to install missing packages
+5. `pnpm run dev`
 6. Open [http://localhost:3000](http://localhost:3000) in your browser to view the website.
 
 ## Editing the Website
